@@ -1,0 +1,89 @@
+Web app → war
+Java app → jar
+
+mvn validate
+mvn clean
+mvn package
+mvn clean package
+mvn package -DskipTests
+mvn install
+mvn dependency:tree
+
+artifactId  ← lowercase a
+groupId
+version
+packaging
+finalName
+dependencies
+plugins
+
+
+Servlet:
+javax.servlet : servlet-api : 2.5
+
+JUnit 4:
+junit : junit : 4.13.2
+
+MySQL:
+com.mysql : mysql-connector-java
+(or mysql-connector-j)
+
+Tomcat plugin:
+org.apache.tomcat.maven.plugins
+:
+tomcat7-maven-plugin
+:
+2.2
+
+
+
+git init
+git clone <url>
+git status
+git add .
+git commit -m "message"
+git log
+git diff
+
+git switch -c payment
+git switch main
+git merge payment
+git merge --abort
+
+git restore file
+git restore --staged file
+git revert <commit>
+
+git diff file > changes.patch
+git apply changes.patch
+
+git pull origin main
+git push origin main
+
+git stash
+git stash pop
+
+
+
+
+docker pull ubuntu
+docker build -t cems-app .
+docker images
+
+docker run -it ubuntu bash
+docker run -d -p 9090:8080 cems-app
+
+docker ps
+docker ps -a
+
+docker logs cems-container
+docker inspect cems-container
+docker exec -it cems-container bash
+
+docker stop cems-container
+docker start cems-container
+docker rm cems-container
+
+docker tag cems-app yourusername/cems-app:latest
+docker login
+docker push yourusername/cems-app:latest
